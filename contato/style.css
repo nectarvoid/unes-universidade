@@ -240,3 +240,45 @@ footer {
 .redes a:hover {
     background-color: #55555a;
 }
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .logo {
+        max-width: 140px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    h1 {
+        font-size: clamp(24px, 6vw, 32px);
+    }
+
+    h2 {
+        font-size: clamp(20px, 5vw, 28px);
+    }
+
+    main {
+        padding: 30px 5%;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .mapa iframe {
+        height: 220px;
+    }
+
+    .redes a {
+        width: 30px;
+        height: 30px;
+    }
+}
